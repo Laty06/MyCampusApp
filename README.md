@@ -11,7 +11,7 @@ Filière : 4ème année Ingénierie Informatique & Réseaux
 
 Année universitaire : 2025 / 2026
 
-📌 Objectif du projet
+           📌 Objectif du projet
 
 Le but de ce projet est de développer une application mobile fonctionnelle permettant :
 
@@ -23,7 +23,7 @@ La gestion des utilisateurs selon leur rôle
 
 La centralisation des données via Firebase
 
-🧩 Rôles et fonctionnalités
+       🧩 Rôles et fonctionnalités
 
      👨‍🎓 Étudiant
 
@@ -83,7 +83,8 @@ Voir des statistiques globales
 
 Superviser le système
 
-🗂️ Architecture du projet
+        🗂️ Architecture du projet
+        
 src/
 │
 ├── assets/               # Images, icônes, avatar placeholder
@@ -93,14 +94,14 @@ src/
 ├── screens/              # Tous les écrans (Dashboards, Profile, CRUD…)
 ├── services/             # Firebase, APIs, uploadAvatar
 
-🔥 Backend – Firebase
+      🔥 Backend – Firebase
 🔐 Firebase Auth
 
 Authentification par email / mot de passe
 
 Gestion des sessions utilisateurs
 
-📊 Firestore – Collections
+      📊 Firestore – Collections
 users
 {
   "email": "student@gmail.com",
@@ -129,7 +130,7 @@ notifications
   "createdAt": "timestamp"
 }
 
-🖼️ Avatar utilisateur (BONUS ⭐)
+     🖼️ Avatar utilisateur 
 
 Sélection d’image depuis la galerie
 
@@ -139,7 +140,7 @@ URL sauvegardée dans users/{uid}.photoURL
 
 Affichage avec Avatar.Image
 
-🧭 Navigation
+       🧭 Navigation
 
 React Navigation – Stack Navigator
 
@@ -147,7 +148,7 @@ Navigation conditionnelle selon le rôle
 
 Redirection automatique si rôle incorrect
 
-🛠️ Technologies utilisées
+      🛠️ Technologies utilisées
 
 React Native
 
@@ -163,13 +164,13 @@ Expo Image Picker
 
 JavaScript ES6+
 
-🚀 Installation et exécution
+      🚀 Installation et exécution
 git clone https://github.com/Laty06/MyCampusApp
 cd MyCampusApp
 npm install
 npx expo start
 
-⚠️ Difficultés rencontrées
+     ⚠️ Difficultés rencontrées
 
 Gestion des permissions ImagePicker (iOS / Android)
 
@@ -179,7 +180,7 @@ Liaison Firestore ↔ UI dynamique
 
 Gestion des relations cours / étudiants / notes
 
- 📸 Captures d’écran
+     📸 Captures d’écran
 
 | Écran                | Aperçu                                |
 |-------------------   |---------------------------------------|
@@ -190,7 +191,7 @@ Gestion des relations cours / étudiants / notes
 | Registre             | ![](assets/screenshots/Registre.png)   |
 
 
-✅ Conclusion
+     ✅ Conclusion
 
 Ce projet m’a permis de maîtriser :
 
